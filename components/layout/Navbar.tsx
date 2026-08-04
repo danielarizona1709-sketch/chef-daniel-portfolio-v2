@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
+import { Menu, X } from "lucide-react";
 
 const links = [
   { href: "#about", label: "About" },
@@ -12,25 +14,58 @@ const links = [
 ];
 
 export default function Navbar() {
-  return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-yellow-500/20 bg-black/80 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-        <h1 className="text-2xl font-bold text-yellow-500">
-          Chef Daniel
-        </h1>
+  const [isOpen, setIsOpen] = useState(false);
 
-       <nav className="flex gap-6 overflow-x-auto whitespace-nowrap scrollbar-hide px-2">
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 border-b border-yellow-500/20 bg-black/90 backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <Link
+          href="/"
+          className="text-2xl font-bold text-yellow-500"
+        >
+          Chef Daniel
+        </Link>
+
+        {/* Desktop Menu */}
+        <nav className="hidden items-center gap-8 md:flex">
           {links.map((link) => (
             <Link
               key={link.label}
               href={link.href}
-              className="transition hover:text-yellow-500"
+              className="transition duration-300 hover:text-yellow-500"
             >
               {link.label}
             </Link>
           ))}
         </nav>
+
+        {/* Mobile Menu Button */}
+        <button
+          onClick={() => setIsOpen(!isOpen)}
+          className="text-yellow-500 md:hidden"
+          aria-label="Toggle Menu"
+        >
+          {isOpen ? <X size={30} /> : <Menu size={30} />}
+        </button>
       </div>
+
+      {/* Mobile Menu */}
+      {isOpen && (
+        <nav className="border-t border-yellow-500/20 bg-black md:hidden">
+          <div className="flex flex-col px-6 py-4">
+            {links.map((link) => (
+              <Link
+                key={link.label}
+                href={link.href}
+                onClick={() => setIsOpen(false)}
+                className="py-3 text-white transition hover:text-yellow-500"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </nav>
+      )}
     </header>
   );
 }
