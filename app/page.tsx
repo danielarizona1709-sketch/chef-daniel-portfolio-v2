@@ -8,6 +8,7 @@ import SignatureDishes from "@/components/sections/SignatureDishes";
 import Testimonials from "@/components/sections/Testimonials";
 import Gallery from "@/components/sections/Gallery";
 import Contact from "@/components/sections/Contact";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
       <Testimonials />
       <Gallery />
       <Contact />
+      <Footer />
     </main>
   );
 }
