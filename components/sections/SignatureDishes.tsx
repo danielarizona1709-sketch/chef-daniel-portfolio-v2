@@ -45,14 +45,16 @@ export default function SignatureDishes() {
           {dishes.map((dish) => (
             <div
               key={dish.title}
-              className="overflow-hidden rounded-3xl border border-yellow-500/20 bg-neutral-900 transition hover:-translate-y-2"
+              className="overflow-hidden rounded-3xl border border-yellow-500/20 bg-neutral-900 transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-yellow-500/20"
             >
-              <div className="relative h-64">
+              <div className="relative h-64 overflow-hidden">
                 <Image
                   src={dish.image}
                   alt={dish.title}
                   fill
-                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  className="object-cover transition duration-500 hover:scale-110"
+                  priority
                 />
               </div>
 
