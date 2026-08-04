@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { X } from "lucide-react";
 import { gallery } from "@/data/gallery";
 
 const categories = [
@@ -17,6 +18,11 @@ const categories = [
 export default function Gallery() {
   const [activeCategory, setActiveCategory] = useState("All");
 
+  const [selectedImage, setSelectedImage] = useState<{
+    name: string;
+    src: string;
+  } | null>(null);
+
   const filteredGallery =
     activeCategory === "All"
       ? gallery
@@ -25,7 +31,6 @@ export default function Gallery() {
   return (
     <section id="gallery" className="bg-black py-24">
       <div className="mx-auto max-w-7xl px-6">
-
         <div className="mb-14 text-center">
           <p className="uppercase tracking-[6px] text-yellow-500">
             Portfolio
@@ -49,7 +54,7 @@ export default function Gallery() {
               onClick={() => setActiveCategory(category)}
               className={`rounded-full px-5 py-2 transition ${
                 activeCategory === category
-                  ? "bg-yellow-500 text-black font-semibold"
+                  ? "bg-yellow-500 font-semibold text-black"
                   : "border border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-black"
               }`}
             >
@@ -63,13 +68,15 @@ export default function Gallery() {
           {filteredGallery.map((item) => (
             <div
               key={item.name}
-              className="overflow-hidden rounded-2xl border border-yellow-500/20 bg-neutral-900 transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-yellow-500/20"
+              onClick={() => setSelectedImage(item)}
+              className="cursor-pointer overflow-hidden rounded-2xl border border-yellow-500/20 bg-neutral-900 transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-yellow-500/20"
             >
-              <div className="relative h-72">
+              <div className="relative h-72 overflow-hidden">
                 <Image
                   src={item.src}
                   alt={item.name}
                   fill
+                  sizes="(max-width:768px) 100vw, (max-width:1200px) 50vw, 33vw"
                   className="object-cover transition duration-500 hover:scale-110"
                 />
               </div>
@@ -87,6 +94,33 @@ export default function Gallery() {
           ))}
         </div>
 
+        {/* Lightbox */}
+        {selectedImage && (
+          <div
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-6"
+            onClick={() => setSelectedImage(null)}
+          >
+            <button
+              onClick={() => setSelectedImage(null)}
+              className="absolute right-6 top-6 text-white hover:text-yellow-500"
+            >
+              <X size={40} />
+            </button>
+
+            <div
+              className="relative h-[80vh] w-full max-w-6xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <Image
+                src={selectedImage.src}
+                alt={selectedImage.name}
+                fill
+                sizes="100vw"
+                className="rounded-xl object-contain"
+              />
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
