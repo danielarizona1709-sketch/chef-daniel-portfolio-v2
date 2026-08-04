@@ -19,7 +19,7 @@ export default function Navbar() {
           Chef Daniel
         </h1>
 
-       <nav className="flex gap-8">
+       <nav className="flex gap-6 overflow-x-auto whitespace-nowrap scrollbar-hide px-2">
           {links.map((link) => (
             <Link
               key={link.label}

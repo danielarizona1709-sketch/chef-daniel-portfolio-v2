@@ -3,41 +3,40 @@ import Image from "next/image";
 const dishes = [
   {
     title: "Seafood Pasta",
-    image: "/images/seafood-pasta.jpg",
+    image: "/images/signature/seafood-pasta.jpg",
   },
   {
     title: "Chicken Alfredo",
-    image: "/images/chicken-alfredo.jpg",
+    image: "/images/signature/chicken-alfredo.jpg",
   },
   {
     title: "Jollof Rice",
-    image: "/images/jollof-rice.jpg",
+    image: "/images/signature/jollof-rice.jpg",
   },
   {
     title: "Seafood Rice",
-    image: "/images/seafood-rice.jpg",
+    image: "/images/signature/seafood-rice.jpg",
   },
   {
     title: "Asun Rice",
-    image: "/images/asun-rice.jpg",
+    image: "/images/signature/asun-rice.jpg",
   },
   {
     title: "Buffalo Wings",
-    image: "/images/buffalo-wings.jpg",
+    image: "/images/signature/buffalo-wings.jpg",
   },
 ];
 
 export default function SignatureDishes() {
   return (
-    <section id="signature"
-    >
+    <section id="signature" className="bg-black py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-16 text-center">
           <p className="uppercase tracking-[6px] text-yellow-500">
             Signature Dishes
           </p>
 
-          <h2 className="mt-4 text-5xl font-bold">
+          <h2 className="mt-4 text-5xl font-bold text-white">
             A Taste of My Kitchen
           </h2>
         </div>
@@ -48,17 +47,17 @@ export default function SignatureDishes() {
               key={dish.title}
               className="overflow-hidden rounded-3xl border border-yellow-500/20 bg-neutral-900 transition hover:-translate-y-2"
             >
-             <div className="relative h-64">
-  <Image
-    src={dish.image}
-    alt={dish.title}
-    fill
-    className="object-cover"
-  />
-</div>
+              <div className="relative h-64">
+                <Image
+                  src={dish.image}
+                  alt={dish.title}
+                  fill
+                  className="object-cover"
+                />
+              </div>
 
               <div className="p-6">
-                <h3 className="text-2xl font-semibold">
+                <h3 className="text-2xl font-semibold text-white">
                   {dish.title}
                 </h3>
               </div>
