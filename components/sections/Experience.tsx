@@ -1,31 +1,38 @@
 const experiences = [
   {
-    year: "2022 - 2024",
+    year: "2021 - 2022",
     role: "Kitchen Assistant",
-    company: "Bellefull Restaurant & Fast Food",
+    company: "Bellefull Restaurant & Fast Food, Ekwulobia",
     description:
       "Prepared ingredients, maintained food hygiene standards, supported chefs during service, and learned commercial kitchen operations.",
   },
   {
+    year: "2024 - 2025",
+    role: "Head Cook",
+    company: "Pots & Puddins Restaurant, Ajah, Lagos",
+    description:
+      "Supervised daily kitchen operations, trained junior kitchen staff, maintained food quality and timely service, and assisted with menu planning and stock control.",
+  },
+  {
     year: "2025 - 2026",
     role: "Assistant Chef",
-    company: "Blueroom by Reality",
+    company: "Blueroom by Reality, Surulere, Lagos",
     description:
-      "Prepared Nigerian and Continental dishes, reduced food waste through proper storage, maintained quality standards, and collaborated with the kitchen team.",
+      "Prepared Nigerian and Continental dishes, assisted with menu preparation and presentation, maintained hygiene standards, and supported inventory management.",
   },
   {
-    year: "2026",
-    role: "Head Cook & Manager",
-    company: "Pots & Puddins",
+    year: "June 2026 - July 2026",
+    role: "Chef",
+    company: "Platinum Gee Hotel & Lounge, Surulere, Lagos",
     description:
-      "Managed daily kitchen operations, supervised food production, developed menus, maintained inventory, and ensured consistent customer satisfaction.",
+      "Prepared premium Nigerian, Continental, and grilled dishes, maintained food quality and presentation, ensured compliance with hygiene standards, and supported high-volume service.",
   },
   {
-    year: "Present",
-    role: "Professional Chef",
-    company: "Available for Private Dining, Catering & Events",
+    year: "July 2026 - Present",
+    role: "Private Therapeutic Chef",
+    company: "Golden Park Estate, Ajah, Lagos",
     description:
-      "Providing premium culinary experiences for private clients, celebrations, corporate events, and special occasions.",
+      "Preparing meals suited to diabetic, hypertensive, and post-stroke dietary requirements, supporting daily wellbeing and maintaining accurate meal and care records for a private client.",
   },
 ];
 

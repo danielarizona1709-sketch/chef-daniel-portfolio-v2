@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Chef Daniel is a professional chef based in Lagos, Nigeria, specializing in Nigerian cuisine, Continental dishes, seafood, grills, luxury private dining, weddings, corporate catering, and premium food experiences.",
+    "Chef Daniel is a professional chef based in Lagos, Nigeria, specializing in Nigerian cuisine, Continental dishes, seafood, grills, luxury private dining, and premium food experiences.",
 
   keywords: [
     "Chef Daniel",
@@ -26,8 +26,6 @@ export const metadata: Metadata = {
     "Continental Cuisine",
     "Seafood Chef",
     "Luxury Catering",
-    "Wedding Catering",
-    "Corporate Catering",
     "Event Catering",
     "Food Gallery",
     "Fine Dining",
@@ -75,7 +73,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/images/seo/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Chef Daniel Portfolio",
@@ -91,7 +89,7 @@ export const metadata: Metadata = {
     description:
       "Professional Chef specializing in Nigerian & Continental Cuisine.",
 
-    images: ["/og-image.jpg"],
+    images: ["/images/seo/og-image.jpg"],
   },
 
   icons: {

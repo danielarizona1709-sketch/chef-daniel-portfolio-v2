@@ -1,8 +1,6 @@
 import {
   ChefHat,
   UtensilsCrossed,
-  PartyPopper,
-  Building2,
   CookingPot,
   ClipboardList,
 } from "lucide-react";
@@ -13,18 +11,6 @@ const services = [
     description:
       "Luxury private dining experiences tailored to your taste.",
     icon: ChefHat,
-  },
-  {
-    title: "Wedding Catering",
-    description:
-      "Elegant wedding menus with unforgettable presentation.",
-    icon: PartyPopper,
-  },
-  {
-    title: "Corporate Events",
-    description:
-      "Professional catering for meetings and company events.",
-    icon: Building2,
   },
   {
     title: "Meal Preparation",

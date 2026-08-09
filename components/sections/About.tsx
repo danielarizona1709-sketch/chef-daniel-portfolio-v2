@@ -23,14 +23,18 @@ export default function About() {
           </p>
 
           <p className="leading-8 text-gray-400">
-            Whether it's private dining, weddings, corporate events, or luxury
-            catering, my goal is to deliver meals that leave a lasting
-            impression.
+            Whether it's private dining, meal preparation, or event catering,
+            my goal is to deliver meals that leave a lasting impression.
           </p>
 
-          <button className="mt-10 rounded-full bg-yellow-500 px-8 py-4 font-semibold text-black transition hover:bg-yellow-400">
+          <a
+            href="/cv/Chef-Daniel-CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-10 inline-block rounded-full bg-yellow-500 px-8 py-4 font-semibold text-black transition hover:bg-yellow-400"
+          >
             Download CV
-          </button>
+          </a>
         </div>
 
         {/* Right Side */}

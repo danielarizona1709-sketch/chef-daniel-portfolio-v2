@@ -1,8 +1,22 @@
+import Image from "next/image";
+
 export default function Certificates() {
   const certificates = [
-    "Level 2 Food Safety & Hygiene",
-    "Food Handler Medical Certificate",
-    "IRINDU Catering & Confectionery Certificate",
+    {
+      title: "Food Hygiene Level 2 Interactive",
+      subtitle: "RoSPA & CPD Certified · Score 90% · 28 July 2026",
+      image: "/images/certificates/food-hygiene-level2-certificate.jpg",
+    },
+    {
+      title: "IRINDU Catering & Confectionery Graduation Certificate",
+      subtitle: "15 July 2022",
+      image: "/images/certificates/irindu-graduation-certificate.jpg",
+    },
+    {
+      title: "Food Handler Medical Fitness Certificate",
+      subtitle: "28 July 2026",
+      image: null,
+    },
   ];
 
   return (
@@ -22,14 +36,32 @@ export default function Certificates() {
         <div className="grid gap-8 md:grid-cols-3">
           {certificates.map((certificate) => (
             <div
-              key={certificate}
-              className="rounded-2xl border border-yellow-500/20 bg-neutral-900 p-8 text-center"
+              key={certificate.title}
+              className="rounded-2xl border border-yellow-500/20 bg-neutral-900 overflow-hidden text-center"
             >
-              <div className="text-5xl mb-4">🏅</div>
+              {certificate.image ? (
+                <div className="relative w-full aspect-[4/3]">
+                  <Image
+                    src={certificate.image}
+                    alt={certificate.title}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+              ) : (
+                <div className="w-full aspect-[4/3] flex items-center justify-center text-5xl bg-neutral-900">
+                  🏅
+                </div>
+              )}
 
-              <h3 className="text-xl font-semibold text-white">
-                {certificate}
-              </h3>
+              <div className="p-6">
+                <h3 className="text-lg font-semibold text-white">
+                  {certificate.title}
+                </h3>
+                <p className="mt-2 text-sm text-gray-400">
+                  {certificate.subtitle}
+                </p>
+              </div>
             </div>
           ))}
         </div>

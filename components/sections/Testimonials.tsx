@@ -6,16 +6,16 @@ const testimonials = [
       "Chef Daniel exceeded our expectations. The food was delicious, beautifully presented, and every guest was impressed.",
   },
   {
-    name: "Corporate Client",
-    role: "Business Dinner",
+    name: "Private Client",
+    role: "Family Dinner",
     message:
       "Professional from start to finish. Excellent communication, outstanding dishes, and exceptional service.",
   },
   {
-    name: "Wedding Client",
-    role: "Wedding Reception",
+    name: "Private Client",
+    role: "Home Dining Experience",
     message:
-      "Our wedding menu was unforgettable. Guests are still talking about the food months later.",
+      "Every meal was thoughtfully prepared and beautifully presented. Our family still talks about it.",
   },
 ];
 

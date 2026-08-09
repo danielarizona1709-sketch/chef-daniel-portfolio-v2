@@ -70,7 +70,7 @@ export default function Footer() {
 
             <div className="flex items-center gap-3">
               <Mail size={18} className="text-yellow-500" />
-              <span>danielarizona1709@gmail.com</span>
+              <span>onuabuchiarizona@gmail.com</span>
             </div>
 
             <div className="flex items-center gap-3">
