@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const links = [
@@ -18,11 +19,19 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-yellow-500/20 bg-black/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <Link
           href="/"
-          className="text-2xl font-bold text-yellow-500"
+          className="flex items-center gap-3 text-2xl font-bold text-yellow-500"
         >
+          <Image
+            src="/images/logo/navbar-emblem.png"
+            alt="Chef Daniel emblem"
+            width={44}
+            height={44}
+            className="h-11 w-11"
+            priority
+          />
           Chef Daniel
         </Link>
 

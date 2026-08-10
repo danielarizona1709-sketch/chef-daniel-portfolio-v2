@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   Mail,
   Phone,
@@ -13,9 +14,18 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:grid-cols-3">
         {/* Brand */}
         <div>
-          <h2 className="text-3xl font-bold text-yellow-500">
-            Chef Daniel
-          </h2>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/images/logo/navbar-emblem.png"
+              alt="Chef Daniel emblem"
+              width={40}
+              height={40}
+              className="h-10 w-10"
+            />
+            <h2 className="text-3xl font-bold text-yellow-500">
+              Chef Daniel
+            </h2>
+          </div>
 
           <p className="mt-4 leading-7 text-gray-400">
             Professional Chef specializing in Nigerian, Continental,
